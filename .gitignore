@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+bn/
+*.csv.gz
+gold_state.json
+GC_1d.csv
+flow_bars.csv
+.env
